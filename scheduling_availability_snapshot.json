@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-28T18:50:40Z",
+  "generated_at": "2026-11-28T22:51:21Z",
   "days_requested": 45,
   "source_config": "/Users/joaquinhernandez/Documents/RemoteRocketship Jobs and Linkedin Enrichment/scheduling_coaches.json",
   "coaches": [
@@ -11796,7 +11796,7 @@
   "conversions": {
     "month": "2026-11",
     "timezone": "America/Los_Angeles",
-    "generated_at": "2026-11-28T18:51:16Z",
+    "generated_at": "2026-11-28T22:51:55Z",
     "definition": "Selected by Coachee this / last / trailing 3 calendar months (all sources)",
     "counts": [
       {
